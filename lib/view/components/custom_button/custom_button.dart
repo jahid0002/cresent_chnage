@@ -14,8 +14,8 @@ class CustomButton extends StatelessWidget {
     this.title = '',
     this.marginVertical = 0,
     this.marginHorizontal = 0,
-    this.fillColor = AppColors.primary,
-    this.textColor = AppColors.black,
+    this.fillColor = AppColors.primary2,
+    this.textColor = AppColors.white,
     this.isBorder = false,
     this.fontSize,
     this.borderWidth,
@@ -50,7 +50,7 @@ class CustomButton extends StatelessWidget {
           border: isBorder
               ? Border.all(color: textColor, width: borderWidth ?? .05)
               : null,
-          borderRadius: BorderRadius.circular(borderRadius ?? 10),
+          borderRadius: BorderRadius.circular(borderRadius ?? 15),
           color: fillColor,
         ),
         child: CustomText(

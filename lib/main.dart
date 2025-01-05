@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
       designSize: const Size(392, 852),
       child: GetMaterialApp(
         theme: ThemeData(
-            scaffoldBackgroundColor: AppColors.black,
+            scaffoldBackgroundColor: AppColors.white,
             appBarTheme: const AppBarTheme(
               //surfaceTintColor: AppColors.brinkPink,
                 toolbarHeight: 65,
@@ -47,7 +47,7 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         defaultTransition: Transition.fadeIn,
         transitionDuration: const Duration(milliseconds: 200),
-        initialRoute: AppRoutes.splashScreen,
+        initialRoute: AppRoutes.homeScreen,
         navigatorKey: Get.key,
         getPages: AppRoutes.routes,
       ),

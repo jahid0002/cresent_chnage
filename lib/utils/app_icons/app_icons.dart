@@ -1,7 +1,12 @@
 class AppIcons {
    static const String basePath = "assets/icons";
 
-//   static const String eye = "$basePath/eye.svg";
+   static const String eye = "$basePath/eye.svg";
+   static const String iconGlobe = "$basePath/iconGlobe.svg";
+   static const String shape = "$basePath/Shape.svg";
+   static const String favorite = "$basePath/favorite.svg";
+   static const String checkCircle = "$basePath/checkCircle.svg";
+   static const String loveIcon = "$basePath/loveIcon.png";
 //   static const String eyeOff = "$basePath/eyeOff.svg";
 
 //   ///=========================Nab bar Icon ======================

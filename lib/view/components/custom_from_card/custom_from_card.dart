@@ -50,7 +50,7 @@ class CustomFormCard extends StatelessWidget {
       children: [
         CustomText(
           text: title,
-          color: titleColor ?? AppColors.white,
+          color: titleColor ?? AppColors.black,
           fontWeight: FontWeight.w600,
           fontSize: fontSize ?? 18.w,
           bottom: 12.h,
@@ -69,8 +69,8 @@ class CustomFormCard extends StatelessWidget {
           isPassword: isPassword,
           textEditingController: controller,
           inputTextStyle: GoogleFonts.poppins(color: AppColors.white, fontSize: 18.sp),
-          fillColor: hasBackgroundColor ? AppColors.black : AppColors.black,
-          fieldBorderColor: AppColors.black_05,
+          fillColor: hasBackgroundColor ? AppColors.white02 : AppColors.white02,
+          fieldBorderColor: AppColors.white02,
           keyboardType: keyboardType ?? (isPassword ? TextInputType.visiblePassword : TextInputType.text),
           onTap: onTap,
           maxLines: isPassword ? 1 : maxLine,
