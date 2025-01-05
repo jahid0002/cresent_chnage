@@ -26,7 +26,7 @@ class CustomTextField extends StatefulWidget {
     this.fillColor = AppColors.black_80,
     this.suffixIcon,
     this.suffixIconColor,
-    this.fieldBorderRadius = 16,
+    this.fieldBorderRadius = 20,
     this.fieldBorderColor = Colors.transparent, //const Color(0xffB5D8EE),
     this.isPassword = false,
     this.isPrefixIcon = true,
@@ -102,7 +102,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
         errorMaxLines: 2,
         hintText: widget.hintText,
         hintStyle: widget.hintStyle ??
-            GoogleFonts.poppins(
+            GoogleFonts.roboto(
                 fontSize: 16,
                 fontWeight: FontWeight.w400,
                 color: AppColors.black_80),
