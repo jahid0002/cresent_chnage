@@ -7,6 +7,7 @@ class AppIcons {
    static const String favorite = "$basePath/favorite.svg";
    static const String checkCircle = "$basePath/checkCircle.svg";
    static const String loveIcon = "$basePath/loveIcon.png";
+   static const String settings = "$basePath/settings.svg";
 //   static const String eyeOff = "$basePath/eyeOff.svg";
 
 //   ///=========================Nab bar Icon ======================

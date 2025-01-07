@@ -70,10 +70,15 @@ class HomeScreen extends StatelessWidget {
                     Row(
                       children: [
                         CustomHomeThreeButton(name: "NonProfits"),
-                        CustomHomeThreeButton(
-                          name: "Mosque",
-                          color: AppColors.white02,
-                          textClr: AppColors.primary,
+                        GestureDetector(
+                          onTap: () {
+                            Get.toNamed(AppRoutes.calenderSettingScreen);
+                          },
+                          child: CustomHomeThreeButton(
+                            name: "Mosque",
+                            color: AppColors.white02,
+                            textClr: AppColors.primary,
+                          ),
                         ),
                         CustomHomeThreeButton(
                           name: "Charities",
