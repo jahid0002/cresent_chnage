@@ -9,6 +9,7 @@ class AppColors {
 
   static const Color primary = Color(0xff003E49); 
   static const Color primary2 = Color(0xff065B6F);
+  static const Color primary3 = Color(0xff5E8483);
   static const Color gradientWhite = Color(0xffDBEFF0);
   static const Color gradientBlue = Color(0xffFFFFFF); 
   static const Color socialButtonColor = Color(0xffDEEFEF); 

@@ -13,6 +13,7 @@ class CustomRoyelAppbar extends StatelessWidget implements PreferredSizeWidget {
   //final void Function()? leftOnTap;
   final void Function()? rightOnTap;
   final bool? leftIcon;
+  final Color? textColor;
 
   const CustomRoyelAppbar({
     super.key,
@@ -20,7 +21,7 @@ class CustomRoyelAppbar extends StatelessWidget implements PreferredSizeWidget {
    // this.leftOnTap,
     this.rightIcon,
     this.rightOnTap,
-    this.leftIcon = false,
+    this.leftIcon = false, this.textColor,
   });
 
   @override
@@ -46,8 +47,8 @@ class CustomRoyelAppbar extends StatelessWidget implements PreferredSizeWidget {
         title: CustomText(
           text: titleName ?? "",
           fontSize: 24.w,
-          fontWeight: FontWeight.w700,
-          color: AppColors.primary,
+          fontWeight: FontWeight.w400,
+          color: textColor ?? AppColors.primary,
         ));
   }
 

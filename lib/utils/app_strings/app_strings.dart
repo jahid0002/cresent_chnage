@@ -24,9 +24,11 @@ class AppStrings {
   static const String password = 'Password';
 
   static const String confirm = 'Confirm';
+  static const String confirmChanges = 'Confirm Changes';
   static const String addApplePay = 'Add Apple Pay';
   static const String taxNumber = 'Tax Number';
   static const String cVV = 'CVV';
+  static const String yourRewards = 'Your Rewards';
   static const String expiryDate = 'Expiry Date';
   static const String numberonCard = 'Number on Card';
   static const String cardTax = 'Card & Tax';
@@ -44,11 +46,29 @@ class AppStrings {
   static const String search = 'Search';
   static const String taxDeductible  = 'Tax Deductible ';
   static const String roundUp  = 'Round Up';
+  static const String roundUpsThisMonth  = 'Round Ups this month ';
   static const String oneTime  = 'One Time';
   static const String reoccuring  = 'Re occuring';
   static const String youth  = 'Youth';
   static const String utilities  = 'Utilities';
   static const String imamAndSheikh  = 'Imam & Sheikhs';
+  static const String transactions  = 'Transactions';
+  static const String rewards  = 'Rewards';
+  static const String setting  = 'Setting';
+  static const String personal  = 'Personal';
+  static const String security  = 'Security';
+  static const String notifications  = 'Notifications';
+  static const String finance  = 'Finance';
+  static const String support  = 'Support';
+  static const String notification  = 'Notification';
+  static const String logOut  = 'Log Out';
+  static const String changePassword  = 'Change Password';
+  static const String newPassword  = 'New Password';
+  static const String confirmNewPassword  = 'Confirm new password';
+  static const String legalFirstNameT  = 'Legal First Name';
+  static const String legalLasttNameT  = 'Legal Last Name';
+  static const String redeem  = 'Redeem';
+
   static const String loremipsumdolor =
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros.';
 }
