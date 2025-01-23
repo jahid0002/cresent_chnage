@@ -18,6 +18,12 @@ import 'package:crescent_changes/view/screens/home_screen/settings_screen/settin
 import 'package:crescent_changes/view/screens/spalash_screen/spalash_screen.dart';
 import 'package:get/get.dart';
 
+import '../../view/screens/auth_screen/sign_up_about_screen.dart';
+import '../../view/screens/auth_screen/sign_up_card_screen.dart';
+import '../../view/screens/auth_screen/sign_up_consent_screen.dart';
+import '../../view/screens/auth_screen/sign_up_screen.dart';
+import '../../view/screens/auth_screen/social_screen.dart';
+
 class AppRoutes {
   ///===========================Authentication==========================
   static const String splashScreen = "/SplashScreen";
@@ -37,6 +43,11 @@ class AppRoutes {
   static const String personalScreen = "/PersonalScreen";
   static const String rewardsScreen = "/RewardsScreen";
   static const String businessRewardsScreen = "/BusinessRewardsScreen";
+  static const String socialScreen = "/SocialScreen";
+  static const String signUpScreen = "/SignUpScreen";
+  static const String signUpAboutScreen = "/SignUpAboutScreen";
+  static const String signUpCardScreen = "/SignUpCardScreen";
+  static const String signUpConsentScreen = "/SignUpConsentScreen";
 
 
   static List<GetPage> routes = [
@@ -58,6 +69,12 @@ class AppRoutes {
     GetPage(name: personalScreen, page: () => PersonalScreen()),
     GetPage(name: rewardsScreen, page: () => RewardsScreen()),
     GetPage(name: businessRewardsScreen, page: () => BusinessRewardsScreen()),
+    GetPage(name: socialScreen, page: () => SocialScreen()),
+    GetPage(name: signUpScreen, page: () => SignUpScreen()),
+    GetPage(name: signUpAboutScreen, page: () => SignUpAboutScreen()),
+    GetPage(name: signUpCardScreen, page: () => SignUpCardScreen()),
+    GetPage(name: signUpCardScreen, page: () => SignUpCardScreen()),
+    GetPage(name: signUpConsentScreen, page: () => SignUpConsentScreen()),
 
 
 
