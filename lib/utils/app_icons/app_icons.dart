@@ -8,6 +8,13 @@ class AppIcons {
    static const String checkCircle = "$basePath/checkCircle.svg";
    static const String loveIcon = "$basePath/loveIcon.png";
    static const String settings = "$basePath/settings.svg";
+   static const String fb = "$basePath/facebook.svg";
+   static const String apple = "$basePath/Apple.svg";
+   static const String logoIcon = "$basePath/logoIcon.png";
+   static const String one = "$basePath/one.svg";
+   static const String two = "$basePath/two.svg";
+   static const String three = "$basePath/three.svg";
+   static const String four = "$basePath/four.svg";
 //   static const String eyeOff = "$basePath/eyeOff.svg";
 
 //   ///=========================Nab bar Icon ======================
@@ -51,9 +58,6 @@ class AppIcons {
   static const String mail = "$basePath/mail.svg";
   static const String person = "$basePath/person.svg";
   static const String users = "$basePath/users.svg";
-
-
-  static const String apple = "$basePath/apple.svg";
   static const String google = "$basePath/google.svg";
   static const String setting = "$basePath/setting.svg";
   static const String upload = "$basePath/upload.svg";

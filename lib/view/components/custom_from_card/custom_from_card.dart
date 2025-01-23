@@ -57,6 +57,7 @@ class CustomFormCard extends StatelessWidget {
           maxLines: 2,
         ),
         CustomTextField(
+          isDens: true,
           prefixIcon: prefixIcon,
           validator: validator,
           readOnly: readOnly,
@@ -68,15 +69,15 @@ class CustomFormCard extends StatelessWidget {
           suffixIcon: suffixIcon,
           isPassword: isPassword,
           textEditingController: controller,
-          inputTextStyle: GoogleFonts.poppins(color: AppColors.white, fontSize: 18.sp),
+          inputTextStyle: GoogleFonts.poppins(color: AppColors.black, fontSize: 18.sp),
           fillColor: hasBackgroundColor ? AppColors.white02 : AppColors.white02,
           fieldBorderColor: AppColors.white02,
           keyboardType: keyboardType ?? (isPassword ? TextInputType.visiblePassword : TextInputType.text),
           onTap: onTap,
           maxLines: isPassword ? 1 : maxLine,
-          fieldBorderRadius: 15,
+          fieldBorderRadius: 30,
         ),
-        SizedBox(height: 15.h),
+        SizedBox(height: 8.h),
       ],
     );
   }
