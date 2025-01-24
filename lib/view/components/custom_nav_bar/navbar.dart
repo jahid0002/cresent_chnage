@@ -1,8 +1,8 @@
 // ignore_for_file: prefer_const_constructors
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/utils/app_icons/app_icons.dart';
-import 'package:crescent_changes/view/components/custom_image/custom_image.dart';
-import 'package:crescent_changes/view/screens/home_screen/home_screen.dart';
+import 'package:crescent_changes/view/screens/profile/profile_dashbrod_screen.dart';
+import 'package:crescent_changes/view/screens/home/home_screen/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -21,13 +21,15 @@ class _NavBarState extends State<NavBar> {
 
   List<String> unselectedIcon = [
     AppIcons.iconGlobe,
-    AppIcons.globe,
-
+    AppIcons.person,
   ];
+
+  List<IconData> icons = [Icons.language, Icons.person];
+  List<IconData> icons2 = [Icons.language_outlined, Icons.person_outline];
 
   List<String> selectedIcon = [
     AppIcons.iconGlobe,
-    AppIcons.globe,
+    AppIcons.person,
   ];
   /* final List<String> userNavText = [
     AppStrings.home,
@@ -61,40 +63,24 @@ class _NavBarState extends State<NavBar> {
         children: List.generate(
           unselectedIcon.length,
           (index) => InkWell(
-              onTap: () => onTap(index),
-              child: Column(
-                children: [
-                  CustomImage(
-                    imageSrc: index == bottomNavIndex
-                        ? selectedIcon[index]
-                        : unselectedIcon[index],
-                    height: 30.h,
-                    width: 30.w,
-                    imageColor: index == bottomNavIndex
-                        ? AppColors.primary
-                        : AppColors.white,
-                  ),
-                  /*Image.asset(
-                    index == bottomNavIndex
-                        ? selectedIcon[index]
-                        : unselectedIcon[index],
-                    height: 24.h,
-                    width: 24.w,
-                    color: index == bottomNavIndex
-                        ? AppColors.green
-                        : AppColors.primary,
-                  ),*/
-                  /*CustomText(
-                    top: 6,
-                    fontWeight: FontWeight.w400,
-                    fontSize: 12,
-                    text: userNavText[index],
-                    color: index == bottomNavIndex
-                        ? AppColors.whiteDarkActive
-                        : AppColors.whiteDarkActive,
-                  ),*/
-                ],
-              )),
+            onTap: () => onTap(index),
+            child: Icon(
+              index == bottomNavIndex ? icons[index] : icons2[index],
+              color: index == bottomNavIndex
+                  ? AppColors.primary
+                  : Colors.grey.shade500,
+              size: 32.h,
+            ),
+            //  CustomImage(
+            //   imageSrc: index == bottomNavIndex
+            //       ? selectedIcon[index]
+            //       : unselectedIcon[index],
+            //   height: 30.h,
+            //   width: 30.w,
+            //   imageColor:
+            //       index == bottomNavIndex ? AppColors.primary : AppColors.black,
+            // ),
+          ),
         ),
       ),
     );
@@ -104,7 +90,7 @@ class _NavBarState extends State<NavBar> {
     if (index == 0 && widget.currentIndex != 0) {
       Get.offAll(() => HomeScreen());
     } else if (index == 1 && widget.currentIndex != 1) {
-      //Get.offAll(() => MyBookingsScreen());
+      Get.offAll(() => ProfileDashBrodeScreen());
     }
   }
 }

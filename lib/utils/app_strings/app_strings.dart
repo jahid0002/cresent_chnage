@@ -68,6 +68,9 @@ class AppStrings {
   static const String legalFirstNameT  = 'Legal First Name';
   static const String legalLasttNameT  = 'Legal Last Name';
   static const String redeem  = 'Redeem';
+  static const String nonProfits  = 'NonProfits';
+  static const String mosque  = 'Mosque';
+  static const String charities  = 'Charities';
 
   static const String loremipsumdolor =
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros.';

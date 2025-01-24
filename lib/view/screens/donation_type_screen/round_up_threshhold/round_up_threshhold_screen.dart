@@ -3,8 +3,8 @@
 import 'package:crescent_changes/core/app_routes/app_routes.dart';
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
-import 'package:crescent_changes/view/screens/home_screen/donation_type_screen/inner_widget/custom_home_banner.dart';
-import 'package:crescent_changes/view/screens/home_screen/inner_widget/custom_home_three_button.dart';
+import 'package:crescent_changes/view/screens/donation_type_screen/inner_widget/custom_home_banner.dart';
+import 'package:crescent_changes/view/screens/home/inner_widget/custom_home_three_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';

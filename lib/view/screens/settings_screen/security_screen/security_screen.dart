@@ -34,38 +34,40 @@ class SecurityScreen extends StatelessWidget {
           SizedBox(
             height: 20.h,
           ),
-         Padding(
-           padding: EdgeInsets.symmetric(horizontal: 20, vertical: 8.0),
-           child: Column(
-             crossAxisAlignment: CrossAxisAlignment.start,
-             children: [
-               CustomText(
-                 text: AppStrings.changePassword,
-                 fontSize: 20.w,
-                 fontWeight: FontWeight.w400,
-                 color: AppColors.black,
-                 bottom: 20.h,
-               ),
-               CustomFormCard(
-                   title: AppStrings.changePassword,
-                   controller: TextEditingController()),
-               CustomFormCard(
-                   title: AppStrings.newPassword,
-                   controller: TextEditingController()),
-               CustomFormCard(
-                   title: AppStrings.confirmNewPassword,
-                   controller: TextEditingController()),
-               CustomText(
-                top: 20.h,
-                 text: "Use 8 more characters with a mix of letters, capital letters & numbers",
-                 fontSize: 12.w,
-                 fontWeight: FontWeight.w400,
-                 color: AppColors.black,
-                 bottom: 80.h,
-                 maxLines: 3,
-               ),
-               CustomButton(onTap: (){}, title: AppStrings.confirm,)
-             ],
+         Expanded(
+           child: Padding(
+             padding: EdgeInsets.symmetric(horizontal: 20, vertical: 8.0),
+             child: ListView(
+                shrinkWrap: true,
+               children: [
+                 CustomText(
+                   text: AppStrings.changePassword,
+                   fontSize: 20.w,
+                   fontWeight: FontWeight.w400,
+                   color: AppColors.black,
+                   bottom: 20.h,
+                 ),
+                 CustomFormCard(
+                     title: AppStrings.changePassword,
+                     controller: TextEditingController()),
+                 CustomFormCard(
+                     title: AppStrings.newPassword,
+                     controller: TextEditingController()),
+                 CustomFormCard(
+                     title: AppStrings.confirmNewPassword,
+                     controller: TextEditingController()),
+                 CustomText(
+                  top: 20.h,
+                   text: "Use 8 more characters with a mix of letters, capital letters & numbers",
+                   fontSize: 12.w,
+                   fontWeight: FontWeight.w400,
+                   color: AppColors.black,
+                   bottom: 80.h,
+                   maxLines: 3,
+                 ),
+                 CustomButton(onTap: (){}, title: AppStrings.confirm,)
+               ],
+             ),
            ),
          )
         ],

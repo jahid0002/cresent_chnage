@@ -3,7 +3,7 @@ import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/utils/app_strings/app_strings.dart';
 import 'package:crescent_changes/view/components/custom_royel_appbar/custom_royel_appbar.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
-import 'package:crescent_changes/view/screens/home_screen/rewards_screen/inner_widget/custom_reward_container.dart';
+import 'package:crescent_changes/view/screens/rewards_screen/inner_widget/custom_reward_container.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

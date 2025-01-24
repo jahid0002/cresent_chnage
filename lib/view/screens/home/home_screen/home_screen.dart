@@ -5,32 +5,34 @@ import 'package:crescent_changes/utils/app_strings/app_strings.dart';
 import 'package:crescent_changes/view/components/custom_nav_bar/navbar.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
 import 'package:crescent_changes/view/components/custom_text_field/custom_text_field.dart';
-import 'package:crescent_changes/view/screens/home_screen/inner_widget/custom_home_three_button.dart';
+import 'package:crescent_changes/view/screens/home/controller/home_controller.dart';
+import 'package:crescent_changes/view/screens/home/inner_widget/custom_home_three_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'inner_widget/custom_home_container.dart';
+import '../inner_widget/custom_home_container.dart';
 
 class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+  HomeScreen({super.key});
+
+  final HomeController controller = Get.find<HomeController>();
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SingleChildScrollView(
-        child: Column(
+      body: Obx(() {
+        return Column(
           children: [
             Container(
               height: MediaQuery.sizeOf(context).height / 3.5,
               width: MediaQuery.sizeOf(context).width,
               decoration: BoxDecoration(
-                  color: AppColors.primary,
+                color: AppColors.primary,
                 borderRadius: BorderRadius.only(
                   bottomLeft: Radius.circular(30.r),
                   bottomRight: Radius.circular(30.r),
                 ),
               ),
-        
               child: Padding(
                 padding: EdgeInsets.only(top: 60.h, right: 20.w, left: 20.w),
                 child: Column(
@@ -69,21 +71,32 @@ class HomeScreen extends StatelessWidget {
                     ),
                     Row(
                       children: [
-                        CustomHomeThreeButton(name: "NonProfits"),
-                        GestureDetector(
+                        CustomHomeThreeButton(
                           onTap: () {
-                            Get.toNamed(AppRoutes.calenderSettingScreen);
+                            controller.selectedTab.value =
+                                AppStrings.nonProfits;
                           },
-                          child: CustomHomeThreeButton(
-                            name: "Mosque",
-                            color: AppColors.white02,
-                            textClr: AppColors.primary,
-                          ),
+                          name: AppStrings.nonProfits,
+                          color: controller.selectedTab.value == AppStrings.nonProfits ? AppColors.primary2: AppColors.white02,
+                          textClr:controller.selectedTab.value == AppStrings.nonProfits ? AppColors.white02 :  AppColors.primary,
                         ),
                         CustomHomeThreeButton(
-                          name: "Charities",
-                          color: AppColors.white02,
-                          textClr: AppColors.primary,
+                          onTap: () { 
+                             controller.selectedTab.value =
+                                AppStrings.mosque;
+                          },
+                          name: AppStrings.mosque,
+                         color: controller.selectedTab.value == AppStrings.mosque ? AppColors.primary2: AppColors.white02,
+                          textClr:controller.selectedTab.value == AppStrings.mosque ? AppColors.white02 :  AppColors.primary,
+                        ),
+                        CustomHomeThreeButton(
+                          onTap: () { 
+                             controller.selectedTab.value =
+                                AppStrings.charities;
+                          },
+                          name: AppStrings.charities,
+                         color: controller.selectedTab.value == AppStrings.charities ? AppColors.primary2: AppColors.white02,
+                          textClr:controller.selectedTab.value == AppStrings.charities ? AppColors.white02 :  AppColors.primary,
                         ),
                       ],
                     ),
@@ -91,19 +104,27 @@ class HomeScreen extends StatelessWidget {
                 ),
               ),
             ),
+
             ///================ Container banner =================
-            Column(
-                children: List.generate(3, (index) {
-              return CustomHomeContainer(
-                onTapLove: (){
-                  Get.toNamed(AppRoutes.organisationScreen);
-                },
-              );
-            }))
+            Expanded(
+              child: ListView(
+                  padding: EdgeInsets.zero,
+                  shrinkWrap: true,
+                  children: List.generate(3, (index) {
+                    return CustomHomeContainer(
+                      onTap: () {
+                        Get.toNamed(AppRoutes.organisationScreen);
+                      },
+                      onTapLove: () {},
+                    );
+                  })),
+            )
           ],
-        ),
+        );
+      }),
+      bottomNavigationBar: NavBar(
+        currentIndex: 0,
       ),
-      bottomNavigationBar: NavBar(currentIndex: 0,),
     );
   }
 }

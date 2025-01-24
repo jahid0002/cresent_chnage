@@ -6,9 +6,7 @@ import 'package:crescent_changes/utils/app_const/app_const.dart';
 import 'package:crescent_changes/utils/app_icons/app_icons.dart';
 import 'package:crescent_changes/utils/app_strings/app_strings.dart';
 import 'package:crescent_changes/view/components/custom_button/custom_button.dart';
-import 'package:crescent_changes/view/components/custom_from_card/custom_from_card.dart';
 import 'package:crescent_changes/view/components/custom_image/custom_image.dart';
-import 'package:crescent_changes/view/components/custom_nav_bar/navbar.dart';
 import 'package:crescent_changes/view/components/custom_netwrok_image/custom_network_image.dart';
 import 'package:crescent_changes/view/components/custom_royel_appbar/custom_royel_appbar.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
@@ -43,7 +41,7 @@ class OrganisationScreen extends StatelessWidget {
                     bottom: -50.h,
                     left: 20.w,
                     child: CustomNetworkImage(
-                      imageUrl: AppConstants.profileImage,
+                      imageUrl: AppConstants.profileImage2,
                       height: 100,
                       width: 100,
                       boxShape: BoxShape.circle,
@@ -205,9 +203,7 @@ class OrganisationScreen extends StatelessWidget {
           ],
         ),
       ),
-      bottomNavigationBar: NavBar(
-        currentIndex: 0,
-      ),
+     
     );
   }
 }
