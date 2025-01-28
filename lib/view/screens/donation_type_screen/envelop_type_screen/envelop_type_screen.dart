@@ -1,6 +1,7 @@
 // ignore_for_file: prefer_const_constructors
 
 import 'package:crescent_changes/core/app_routes/app_routes.dart';
+import 'package:crescent_changes/helper/shared_prefe/shared_prefe.dart';
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/utils/app_const/app_const.dart';
 import 'package:crescent_changes/utils/app_strings/app_strings.dart';
@@ -80,9 +81,17 @@ class EnvelopTypeScreen extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 40.0),
             child: Column(
               children: [
-                CustomButton(
-                  onTap: () {
-                    Get.toNamed(AppRoutes.donationSummaryScreen);
+                CustomButton( 
+                   fillColor: AppColors.white02,
+                  textColor: AppColors.black,
+                  onTap: () async{ 
+                   final type = await SharePrefsHelper.getString(AppConstants.donationType); 
+
+                   if(type == AppStrings.roundUp){
+                      Get.toNamed(AppRoutes.roundUpThreshholdScreen);
+                   }
+
+                   // Get.toNamed(AppRoutes.donationSummaryScreen);
                   },
                   title: AppStrings.youth,
                 ),
