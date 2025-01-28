@@ -7,7 +7,9 @@ class AppStrings {
   static const String passwordFieldCantBeEmpty = "Please enter your password";
   static const String checknetworkconnection = "Check network connection";
   static const String enterThe8Character = "Please Enter The 8 character";
-  static const String passwordNotMatch = "Passwords do not match";
+  static const String passwordNotMatch = "Passwords do not match"; 
+  static const String tabHere = "Tab Here"; 
+
 
   //================== Custom Controller String ===================//
 

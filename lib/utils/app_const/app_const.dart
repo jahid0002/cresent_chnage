@@ -1,7 +1,8 @@
 class AppConstants {
   static String bearerToken = "BearerToken";
   static String refreshToken = "RefreshToken";
-  static String userId = "UserId";
+  static String userId = "UserId"; 
+  static String donationType = "DonationType"; 
 
   static String onBoard = "Onboard";
 
@@ -39,4 +40,7 @@ class AppConstants {
 
 enum Status { loading, error, completed, internetError }
 
-enum UserType { myProfile, anotherProfile }
+enum UserType { myProfile, anotherProfile } 
+
+// ignore: constant_identifier_names
+enum DonationType {RoundUp, OneTime, ReOccuring}

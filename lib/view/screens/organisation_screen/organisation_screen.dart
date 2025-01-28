@@ -10,13 +10,16 @@ import 'package:crescent_changes/view/components/custom_image/custom_image.dart'
 import 'package:crescent_changes/view/components/custom_netwrok_image/custom_network_image.dart';
 import 'package:crescent_changes/view/components/custom_royel_appbar/custom_royel_appbar.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
-import 'package:crescent_changes/view/components/custom_text_field/custom_text_field.dart';
+import 'package:crescent_changes/view/components/custom_textfield_with_popup/custom_textfield_with_popup.dart';
+import 'package:crescent_changes/view/screens/organisation_screen/controller/controller.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
 class OrganisationScreen extends StatelessWidget {
-  const OrganisationScreen({super.key});
+  OrganisationScreen({super.key});
+
+  final OrganisationController controller = Get.find<OrganisationController>();
 
   @override
   Widget build(BuildContext context) {
@@ -152,27 +155,43 @@ class OrganisationScreen extends StatelessWidget {
                     height: 20.h,
                   ),
                   //================= giving list ================
-                  CustomTextField(
-                    hintText: "Youth",
+                  // CustomTextField(
+                  //   hintText: "Youth",
+                  //   fillColor: AppColors.white02,
+                  //   suffixIcon: Icon(Icons.keyboard_arrow_down_rounded),
+                  // ),
+                  CustomTextfieldWithPopup( 
+                     hintText: "Youth",
                     fillColor: AppColors.white02,
-                    suffixIcon: Icon(Icons.keyboard_arrow_down_rounded),
+                    items: controller.items,
+                    icons: Icons.arrow_drop_down, 
+                    controller: controller.youthController.value,
                   ),
+
                   SizedBox(
                     height: 12.h,
-                  ),
-                  CustomTextField(
-                    hintText: "Utilities",
+                  ), 
+
+                     CustomTextfieldWithPopup( 
+                     hintText: "Utilities",
                     fillColor: AppColors.white02,
-                    suffixIcon: Icon(Icons.keyboard_arrow_down_rounded),
+                    items: controller.items,
+                    icons: Icons.arrow_drop_down, 
+                    controller: controller.utilitiesController.value,
                   ),
+                 
                   SizedBox(
                     height: 12.h,
-                  ),
-                  CustomTextField(
-                    hintText: "Imam",
+                  ), 
+
+                    CustomTextfieldWithPopup( 
+                     hintText: "Imam",
                     fillColor: AppColors.white02,
-                    suffixIcon: Icon(Icons.keyboard_arrow_down_rounded),
+                    items: controller.items,
+                    icons: Icons.arrow_drop_down, 
+                    controller: controller.imamController.value,
                   ),
+                
                   SizedBox(
                     height: 12.h,
                   ),
@@ -192,18 +211,24 @@ class OrganisationScreen extends StatelessWidget {
                       )
                     ],
                   ),
-                  SizedBox(height: 20.h,),
-                  CustomButton(onTap: (){
-                    Get.toNamed(AppRoutes.donationTypeScreen);
-                  }, title: AppStrings.donate,),
-                  SizedBox(height: 40.h,),
+                  SizedBox(
+                    height: 20.h,
+                  ),
+                  CustomButton(
+                    onTap: () {
+                      Get.toNamed(AppRoutes.donationTypeScreen);
+                    },
+                    title: AppStrings.donate,
+                  ),
+                  SizedBox(
+                    height: 40.h,
+                  ),
                 ],
               ),
             )
           ],
         ),
       ),
-     
     );
   }
 }

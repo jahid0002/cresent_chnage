@@ -25,7 +25,7 @@ class CustomHomeThreeButton extends StatelessWidget {
           // height: 35.h,
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
           decoration: BoxDecoration(
-            color: color ?? AppColors.primary2,
+            color: color ?? AppColors.primary,
             borderRadius: BorderRadius.circular(30),
           ),
           child: CustomText(

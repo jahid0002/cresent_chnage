@@ -19,7 +19,7 @@ class RoundUpThreshholdScreen extends StatelessWidget {
         children: [
           CustomHomeBanner(
             titleNameText: "Set",
-            lasttitleNameText: "Threshole",
+            lasttitleNameText: "Threshold",
           ),
           SizedBox(
             height: 100,
@@ -40,18 +40,47 @@ class RoundUpThreshholdScreen extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    CustomHomeThreeButton(name: "\$10",fontSize: 20.w ,),
-                    CustomHomeThreeButton(name: "\$20",fontSize: 20.w ),
-                    CustomHomeThreeButton(name: "\$30",fontSize: 20.w ),
-                    CustomHomeThreeButton(name: "\$40",fontSize: 20.w ),
+                    CustomHomeThreeButton(
+                      onTap: () {
+                        Get.toNamed(AppRoutes.duplicateScreen);
+                      },
+                      name: "\$10",
+                      fontSize: 20.w,
+                    ),
+                    CustomHomeThreeButton(
+                      onTap: () {
+                        Get.toNamed(AppRoutes.duplicateScreen);
+                      },
+                      name: "\$20",
+                      fontSize: 20.w,
+                    ),
+                    CustomHomeThreeButton(
+                      onTap: () {
+                        Get.toNamed(AppRoutes.duplicateScreen);
+                      },
+                      name: "\$30",
+                      fontSize: 20.w,
+                    ),
+                    CustomHomeThreeButton(
+                      onTap: () {
+                        Get.toNamed(AppRoutes.duplicateScreen);
+                      },
+                      name: "\$40",
+                      fontSize: 20.w,
+                    ),
                   ],
                 ),
-                SizedBox(height: 10.h,),
+                SizedBox(
+                  height: 10.h,
+                ),
                 GestureDetector(
-                  onDoubleTap: (){
-                    Get.toNamed(AppRoutes.duplicateScreen);
-                  },
-                    child: CustomHomeThreeButton(name: "Non",fontSize: 20.w ,)),
+                    onDoubleTap: () {
+                      Get.toNamed(AppRoutes.duplicateScreen);
+                    },
+                    child: CustomHomeThreeButton(
+                      name: "Non",
+                      fontSize: 20.w,
+                    )),
               ],
             ),
           )
