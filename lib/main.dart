@@ -17,12 +17,6 @@ void main() async{
   // Get.put(NetworkController());
 
   runApp(const MyApp());
-/*   runApp(DevicePreview(
-     enabled: !kReleaseMode,
-     builder: (context) =>
-         //====================
-    const MyApp(), // Wrap your app
-   ));*/
   const MyApp();
 }
 
@@ -47,7 +41,7 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         defaultTransition: Transition.fadeIn,
         transitionDuration: const Duration(milliseconds: 200),
-        initialRoute: AppRoutes.socialScreen,
+        initialRoute: AppRoutes.splashScreen,
         navigatorKey: Get.key,
         getPages: AppRoutes.routes,
       ),

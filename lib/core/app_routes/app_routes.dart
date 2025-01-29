@@ -18,11 +18,26 @@ import 'package:crescent_changes/view/screens/settings_screen/settings_screen.da
 import 'package:crescent_changes/view/screens/spalash_screen/spalash_screen.dart';
 import 'package:get/get.dart';
 
+import '../../view/screens/auth_screen/login_screen.dart';
 import '../../view/screens/auth_screen/sign_up_about_screen.dart';
 import '../../view/screens/auth_screen/sign_up_card_screen.dart';
 import '../../view/screens/auth_screen/sign_up_consent_screen.dart';
 import '../../view/screens/auth_screen/sign_up_screen.dart';
 import '../../view/screens/auth_screen/social_screen.dart';
+import '../../view/screens/donation_type_screen/one_time/one_time_screen.dart';
+import '../../view/screens/donation_type_screen/re_occurring/re_occurring.dart';
+import '../../view/screens/donation_type_screen/re_occurring_choose_period/re_occurring_choose_period.dart';
+import '../../view/screens/donation_type_screen/roundup_accounts_screen/roundup_accounts_screen.dart';
+import '../../view/screens/donation_type_screen/roundup_setup_screen/roundup_setup_screen.dart';
+import '../../view/screens/donation_type_screen/set_daily_screen/set_daily_screen.dart';
+import '../../view/screens/etc_scren/all_transactions_page.dart';
+import '../../view/screens/etc_scren/per_organisation_page.dart';
+import '../../view/screens/etc_scren/re_occurring_setup_page.dart';
+import '../../view/screens/etc_scren/redeemed_page.dart';
+import '../../view/screens/etc_scren/round_ups_page.dart';
+import '../../view/screens/etc_scren/total_reoccuring_page.dart';
+import '../../view/screens/etc_scren/total_round_Contributed_page.dart';
+import '../../view/screens/settings_screen/subscriptions_screen/subscriptions_screen.dart';
 
 class AppRoutes {
   ///===========================Authentication==========================
@@ -48,11 +63,30 @@ class AppRoutes {
   static const String signUpAboutScreen = "/SignUpAboutScreen";
   static const String signUpCardScreen = "/SignUpCardScreen";
   static const String signUpConsentScreen = "/SignUpConsentScreen";
+  static const String loginScreen = "/LoginScreen";
+  static const String roundupSetupScreen = "/RoundupSetupScreen";
+  static const String roundupAccountsScreen = "/RoundupAccountsScreen";
+
+
+
+
+  static const String totalReoccuringPage = "/TotalReoccuringPage";
+  static const String perOrganisationPage = "/PerOrganisationPage";
+  static const String reOccurringSetupPage = "/ReOccurringSetupPage";
+  static const String roundUpsPage = "/RoundUpsPage";
+  static const String allTransactionsPage = "/AllTransactionsPage";
+  static const String subscriptionsScreen = "/SubscriptionsScreen";
+  static const String redeemedPage = "/RedeemedPage";
+  static const String totalRoundContributedPage = "/TotalRoundContributedPage";
+  static const String oneTimeScreen = "/OneTimeScreen";
+  static const String reOccurring = "/ReOccurring";
+  static const String reOccurringChoosePeriod = "/ReOccurringChoosePeriod";
+  static const String setDailyScreen = "/SetDailyScreen";
 
 
   static List<GetPage> routes = [
     ///===========================Authentication==========================
-    GetPage(name: splashScreen, page: () => SpalashScreen()),
+    GetPage(name: splashScreen, page: () => SplashScreen()),
     GetPage(name: homeScreen, page: () => HomeScreen()),
     GetPage(name: organisationScreen, page: () => OrganisationScreen()),
     GetPage(name: donationTypeScreen, page: () => DonationTypeScreen()),
@@ -75,6 +109,21 @@ class AppRoutes {
     GetPage(name: signUpCardScreen, page: () => SignUpCardScreen()),
     GetPage(name: signUpCardScreen, page: () => SignUpCardScreen()),
     GetPage(name: signUpConsentScreen, page: () => SignUpConsentScreen()),
+    GetPage(name: loginScreen, page: () => LoginScreen()),
+    GetPage(name: roundupSetupScreen, page: () => RoundupSetupScreen()),
+    GetPage(name: roundupAccountsScreen, page: () => RoundupAccountsScreen()),
+    GetPage(name: totalReoccuringPage, page: () => TotalReoccuringPage()),
+    GetPage(name: perOrganisationPage, page: () => PerOrganisationPage()),
+    GetPage(name: reOccurringSetupPage, page: () => ReOccurringSetupPage()),
+    GetPage(name: roundUpsPage, page: () => RoundUpsPage()),
+    GetPage(name: allTransactionsPage, page: () => AllTransactionsPage()),
+    GetPage(name: subscriptionsScreen, page: () => SubscriptionsScreen()),
+    GetPage(name: redeemedPage, page: () => RedeemedPage()),
+    GetPage(name: totalRoundContributedPage, page: () => TotalRoundContributedPage()),
+    GetPage(name: oneTimeScreen, page: () => OneTimeScreen()),
+    GetPage(name: reOccurring, page: () => ReOccurring()),
+    GetPage(name: reOccurringChoosePeriod, page: () => ReOccurringChoosePeriod()),
+    GetPage(name: setDailyScreen, page: () => SetDailyScreen()),
 
 
 

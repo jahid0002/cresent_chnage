@@ -50,8 +50,8 @@ class DonationSummaryScreen extends StatelessWidget {
                     controller: TextEditingController()),
                 SizedBox(height: 20.h,),
                 CustomButton(onTap: (){
-                  Get.toNamed(AppRoutes.customAmountScreen);
-                }, title: AppStrings.donate,)
+                  Get.toNamed(AppRoutes.homeScreen);
+                }, title: AppStrings.donate,fillColor: AppColors.primary,)
               ],
             ),
             

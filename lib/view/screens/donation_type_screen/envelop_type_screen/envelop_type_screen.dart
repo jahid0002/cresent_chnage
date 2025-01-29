@@ -84,14 +84,16 @@ class EnvelopTypeScreen extends StatelessWidget {
                 CustomButton( 
                    fillColor: AppColors.white02,
                   textColor: AppColors.black,
-                  onTap: () async{ 
-                   final type = await SharePrefsHelper.getString(AppConstants.donationType); 
+                  onTap: () async{
+                    final type = await SharePrefsHelper.getString(AppConstants.donationType);
 
-                   if(type == AppStrings.roundUp){
+                    if(type == AppStrings.roundUp){
                       Get.toNamed(AppRoutes.roundUpThreshholdScreen);
-                   }
-
-                   // Get.toNamed(AppRoutes.donationSummaryScreen);
+                    }else if (type == AppStrings.oneTime){
+                      Get.toNamed(AppRoutes.oneTimeScreen);
+                    }else {
+                      Get.toNamed(AppRoutes.reOccurring);
+                    }
                   },
                   title: AppStrings.youth,
                 ),
@@ -101,7 +103,19 @@ class EnvelopTypeScreen extends StatelessWidget {
                 CustomButton(
                   fillColor: AppColors.white02,
                   textColor: AppColors.black,
-                  onTap: () {},
+                  onTap: () async{
+                    final type = await SharePrefsHelper.getString(AppConstants.donationType);
+
+                    if(type == AppStrings.roundUp){
+                      Get.toNamed(AppRoutes.roundUpThreshholdScreen);
+                    }else if (type == AppStrings.oneTime){
+                     Get.toNamed(AppRoutes.oneTimeScreen);
+                    }else {
+                     Get.toNamed(AppRoutes.reOccurring);
+                    }
+
+                    // Get.toNamed(AppRoutes.donationSummaryScreen);
+                  },
                   title: AppStrings.utilities,
                 ),
                 SizedBox(
@@ -110,7 +124,17 @@ class EnvelopTypeScreen extends StatelessWidget {
                 CustomButton(
                   fillColor: AppColors.white02,
                   textColor: AppColors.black,
-                  onTap: () {},
+                  onTap: () async{
+                    final type = await SharePrefsHelper.getString(AppConstants.donationType);
+
+                    if(type == AppStrings.roundUp){
+                      Get.toNamed(AppRoutes.roundUpThreshholdScreen);
+                    }else if (type == AppStrings.oneTime){
+                      Get.toNamed(AppRoutes.oneTimeScreen);
+                    }else {
+                      Get.toNamed(AppRoutes.reOccurring);
+                    }
+                  },
                   title: AppStrings.imamAndSheikh,
                 ),
                 SizedBox(

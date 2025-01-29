@@ -51,8 +51,8 @@ class CustomFormCard extends StatelessWidget {
         CustomText(
           text: title,
           color: titleColor ?? AppColors.black,
-          fontWeight: FontWeight.w600,
-          fontSize: fontSize ?? 18.w,
+          fontWeight: FontWeight.w500,
+          fontSize: fontSize ?? 16.w,
           bottom: 12.h,
           maxLines: 2,
         ),
@@ -65,7 +65,7 @@ class CustomFormCard extends StatelessWidget {
           hintStyle: GoogleFonts.roboto(
               fontWeight: FontWeight.w400,
               fontSize: 18,
-              color: AppColors.white_50),
+              color: AppColors.black_05),
           suffixIcon: suffixIcon,
           isPassword: isPassword,
           textEditingController: controller,
@@ -75,7 +75,7 @@ class CustomFormCard extends StatelessWidget {
           keyboardType: keyboardType ?? (isPassword ? TextInputType.visiblePassword : TextInputType.text),
           onTap: onTap,
           maxLines: isPassword ? 1 : maxLine,
-          fieldBorderRadius: 30,
+          fieldBorderRadius: 17,
         ),
         SizedBox(height: 8.h),
       ],

@@ -5,6 +5,7 @@ import 'package:crescent_changes/utils/app_strings/app_strings.dart';
 import 'package:crescent_changes/view/components/custom_button/custom_button.dart';
 import 'package:crescent_changes/view/components/custom_from_card/custom_from_card.dart';
 import 'package:crescent_changes/view/components/custom_image/custom_image.dart';
+import 'package:crescent_changes/view/components/custom_royel_appbar/custom_royel_appbar.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -16,6 +17,7 @@ class SignUpScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: CustomRoyelAppbar(titleName: AppStrings.createAccountT,textColor: AppColors.white,),
       backgroundColor: AppColors.primary,
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20.0),

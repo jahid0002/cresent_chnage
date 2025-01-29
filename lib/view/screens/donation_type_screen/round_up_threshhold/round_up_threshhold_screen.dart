@@ -37,38 +37,41 @@ class RoundUpThreshholdScreen extends StatelessWidget {
                   maxLines: 3,
                   bottom: 20.h,
                 ),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    CustomHomeThreeButton(
-                      onTap: () {
-                        Get.toNamed(AppRoutes.duplicateScreen);
-                      },
-                      name: "\$10",
-                      fontSize: 20.w,
-                    ),
-                    CustomHomeThreeButton(
-                      onTap: () {
-                        Get.toNamed(AppRoutes.duplicateScreen);
-                      },
-                      name: "\$20",
-                      fontSize: 20.w,
-                    ),
-                    CustomHomeThreeButton(
-                      onTap: () {
-                        Get.toNamed(AppRoutes.duplicateScreen);
-                      },
-                      name: "\$30",
-                      fontSize: 20.w,
-                    ),
-                    CustomHomeThreeButton(
-                      onTap: () {
-                        Get.toNamed(AppRoutes.duplicateScreen);
-                      },
-                      name: "\$40",
-                      fontSize: 20.w,
-                    ),
-                  ],
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      CustomHomeThreeButton(
+                        onTap: () {
+                          Get.toNamed(AppRoutes.duplicateScreen);
+                        },
+                        name: "\$10",
+                        fontSize: 20.w,
+                      ),
+                      CustomHomeThreeButton(
+                        onTap: () {
+                          Get.toNamed(AppRoutes.duplicateScreen);
+                        },
+                        name: "\$20",
+                        fontSize: 20.w,
+                      ),
+                      CustomHomeThreeButton(
+                        onTap: () {
+                          Get.toNamed(AppRoutes.duplicateScreen);
+                        },
+                        name: "\$30",
+                        fontSize: 20.w,
+                      ),
+                      CustomHomeThreeButton(
+                        onTap: () {
+                          Get.toNamed(AppRoutes.duplicateScreen);
+                        },
+                        name: "\$40",
+                        fontSize: 20.w,
+                      ),
+                    ],
+                  ),
                 ),
                 SizedBox(
                   height: 10.h,

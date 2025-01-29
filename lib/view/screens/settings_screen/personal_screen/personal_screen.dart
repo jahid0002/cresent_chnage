@@ -57,6 +57,9 @@ class PersonalScreen extends StatelessWidget {
                   CustomFormCard(
                       title: AppStrings.streetAddress,
                       controller: TextEditingController()),
+                  CustomFormCard(
+                      title: AppStrings.streetAddress,
+                      controller: TextEditingController()),
                   Row(
                     children: [
                       Flexible(
@@ -73,7 +76,7 @@ class PersonalScreen extends StatelessWidget {
                     ],
                   ),
                   SizedBox(height: 20.h,),
-                  CustomButton(onTap: (){}, title: AppStrings.confirmChanges,)
+                  CustomButton(onTap: (){}, title: AppStrings.confirmChanges,fillColor: AppColors.primary,)
                 ],
               ),
             ),

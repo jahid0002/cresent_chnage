@@ -45,7 +45,7 @@ class NotificationScreen extends StatelessWidget {
                 CustomText(text: "General",
                   fontSize: 20.w,
                   fontWeight: FontWeight.w600,
-                  color: AppColors.primary,
+                  color: AppColors.black,
                   bottom: 10.h,
                 ),
                 Row(
@@ -54,10 +54,10 @@ class NotificationScreen extends StatelessWidget {
                     CustomText(text: "Referrals ",
                       fontSize: 16.w,
                       fontWeight: FontWeight.w600,
-                      color: AppColors.primary2,
+                      color: AppColors.black,
                     ),
                     Switch(value: true,
-                        activeColor: AppColors.primary,
+                        activeColor: AppColors.black,
                         onChanged: (value){})
                   ],
                 ),
@@ -68,10 +68,10 @@ class NotificationScreen extends StatelessWidget {
                     CustomText(text: "Account Updates ",
                       fontSize: 16.w,
                       fontWeight: FontWeight.w600,
-                      color: AppColors.primary2,
+                      color: AppColors.black,
                     ),
                     Switch(value: true,
-                        activeColor: AppColors.primary,
+                        activeColor: AppColors.black,
                         onChanged: (value){})
                   ],
                 )

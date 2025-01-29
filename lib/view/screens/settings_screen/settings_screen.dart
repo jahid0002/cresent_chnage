@@ -15,106 +15,98 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Container(
-        width: MediaQuery.sizeOf(context).width,
-        height: MediaQuery.sizeOf(context).height,
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.bottomCenter,
-            colors: [
-              Color(0xffD9EEEF),
-              Color(0xffFFFFFF),
-            ],
+      backgroundColor: AppColors.primary,
+      body: Column(
+        children: [
+          CustomRoyelAppbar(
+            leftIcon: true,
+            textColor: AppColors.white,
+            titleName: AppStrings.setting,
           ),
-        ),
-        child: Column(
-          children: [
-            CustomRoyelAppbar(
-              leftIcon: true,
-              titleName: AppStrings.setting,
+          SizedBox(
+            height: 40.h,
+          ),
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: 20.0, vertical: 20),
+            child: Column(
+              children: [
+                //========= personal =========
+                CustomTextField(
+                  onTap: (){
+                    Get.toNamed(AppRoutes.personalScreen);
+                  },
+                  readOnly: true,
+                  fillColor: AppColors.white,
+                  hintText: AppStrings.personal,
+                  suffixIcon: Icon(
+                    Icons.add_circle_outline,
+                    color: AppColors.primary,
+                  ),
+                ),
+                SizedBox(height: 8.h,),
+                //========= Security =========
+                CustomTextField(
+                  onTap: (){
+                    Get.toNamed(AppRoutes.securityScreen);
+                  },
+                  readOnly: true,
+                  fillColor: AppColors.white,
+                  hintText: AppStrings.security,
+                  suffixIcon: Icon(
+                    Icons.add_circle_outline,
+                    color: AppColors.primary,
+                  ),
+                ),
+                SizedBox(height: 8.h,),
+                //========= Notifications =========
+                CustomTextField(
+                  onTap: (){
+                    Get.toNamed(AppRoutes.notificationScreen);
+                  },
+                  readOnly: true,
+                  fillColor: AppColors.white,
+                  hintText: AppStrings.notifications,
+                  suffixIcon: Icon(
+                    Icons.add_circle_outline,
+                    color: AppColors.primary,
+                  ),
+                ),
+                SizedBox(height: 8.h,),
+                //========= Finance =========
+                CustomTextField(
+                  onTap: (){
+                    Get.toNamed(AppRoutes.subscriptionsScreen);
+                  },
+                  readOnly: true,
+                  fillColor: AppColors.white,
+                  hintText: AppStrings.subscriptions,
+                  suffixIcon: Icon(
+                    Icons.add_circle_outline,
+                    color: AppColors.primary,
+                  ),
+                ),
+                SizedBox(height: 8.h,),
+                //========= Support =========
+                CustomTextField(
+                  onTap: (){},
+                  readOnly: true,
+                  fillColor: AppColors.white,
+                  hintText: AppStrings.support,
+                  suffixIcon: Icon(
+                    Icons.add_circle_outline,
+                    color: AppColors.primary,
+                  ),
+                ),
+                SizedBox(height: 60.h,),
+
+              ],
             ),
-            SizedBox(
-              height: 40.h,
-            ),
-            Padding(
-              padding: EdgeInsets.symmetric(horizontal: 20.0, vertical: 20),
-              child: Column(
-                children: [
-                  //========= personal =========
-                  CustomTextField(
-                    onTap: (){
-                      Get.toNamed(AppRoutes.personalScreen);
-                    },
-                    readOnly: true,
-                    fillColor: AppColors.white,
-                    hintText: AppStrings.personal,
-                    suffixIcon: Icon(
-                      Icons.add_circle_outline,
-                      color: AppColors.primary,
-                    ),
-                  ),
-                  SizedBox(height: 8.h,),
-                  //========= Security =========
-                  CustomTextField(
-                    onTap: (){
-                      Get.toNamed(AppRoutes.securityScreen);
-                    },
-                    readOnly: true,
-                    fillColor: AppColors.white,
-                    hintText: AppStrings.security,
-                    suffixIcon: Icon(
-                      Icons.add_circle_outline,
-                      color: AppColors.primary,
-                    ),
-                  ),
-                  SizedBox(height: 8.h,),
-                  //========= Notifications =========
-                  CustomTextField(
-                    onTap: (){
-                      Get.toNamed(AppRoutes.notificationScreen);
-                    },
-                    readOnly: true,
-                    fillColor: AppColors.white,
-                    hintText: AppStrings.notifications,
-                    suffixIcon: Icon(
-                      Icons.add_circle_outline,
-                      color: AppColors.primary,
-                    ),
-                  ),
-                  SizedBox(height: 8.h,),
-                  //========= Finance =========
-                  CustomTextField(
-                    onTap: (){
-                      Get.toNamed(AppRoutes.rewardsScreen);
-                    },
-                    readOnly: true,
-                    fillColor: AppColors.white,
-                    hintText: AppStrings.finance,
-                    suffixIcon: Icon(
-                      Icons.add_circle_outline,
-                      color: AppColors.primary,
-                    ),
-                  ),
-                  SizedBox(height: 8.h,),
-                  //========= Support =========
-                  CustomTextField(
-                    onTap: (){},
-                    readOnly: true,
-                    fillColor: AppColors.white,
-                    hintText: AppStrings.support,
-                    suffixIcon: Icon(
-                      Icons.add_circle_outline,
-                      color: AppColors.primary,
-                    ),
-                  ),
-                  SizedBox(height: 60.h,),
-                  CustomButton(onTap: (){}, title: AppStrings.logOut,)
-                ],
-              ),
-            )
-          ],
-        ),
+          )
+        ],
+      ),
+      bottomNavigationBar: Padding(
+        padding: const EdgeInsets.only(left: 20, right: 20, bottom: 30.0),
+        child: CustomButton(onTap: (){}, title: AppStrings.logOut,fillColor: AppColors.lightGreen2,textColor: AppColors.primary,),
       ),
     );
   }
