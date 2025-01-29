@@ -77,8 +77,8 @@ class HomeScreen extends StatelessWidget {
                                 AppStrings.nonProfits;
                           },
                           name: AppStrings.nonProfits,
-                          color: controller.selectedTab.value == AppStrings.nonProfits ? AppColors.primary2: AppColors.white02,
-                          textClr:controller.selectedTab.value == AppStrings.nonProfits ? AppColors.white02 :  AppColors.primary,
+                          color: controller.selectedTab.value == AppStrings.nonProfits ? AppColors.lightGreen4: AppColors.nevyBlue,
+                          textClr:controller.selectedTab.value == AppStrings.nonProfits ? AppColors.primary :  AppColors.white,
                         ),
                         CustomHomeThreeButton(
                           onTap: () { 
@@ -86,8 +86,8 @@ class HomeScreen extends StatelessWidget {
                                 AppStrings.mosque;
                           },
                           name: AppStrings.mosque,
-                         color: controller.selectedTab.value == AppStrings.mosque ? AppColors.primary2: AppColors.white02,
-                          textClr:controller.selectedTab.value == AppStrings.mosque ? AppColors.white02 :  AppColors.primary,
+                         color: controller.selectedTab.value == AppStrings.mosque ? AppColors.lightGreen4: AppColors.nevyBlue,
+                          textClr:controller.selectedTab.value == AppStrings.mosque ? AppColors.primary :  AppColors.white,
                         ),
                         CustomHomeThreeButton(
                           onTap: () { 
@@ -95,8 +95,8 @@ class HomeScreen extends StatelessWidget {
                                 AppStrings.charities;
                           },
                           name: AppStrings.charities,
-                         color: controller.selectedTab.value == AppStrings.charities ? AppColors.primary2: AppColors.white02,
-                          textClr:controller.selectedTab.value == AppStrings.charities ? AppColors.white02 :  AppColors.primary,
+                         color: controller.selectedTab.value == AppStrings.charities ? AppColors.lightGreen4: AppColors.nevyBlue,
+                          textClr:controller.selectedTab.value == AppStrings.charities ? AppColors.primary :  AppColors.white,
                         ),
                       ],
                     ),
