@@ -44,6 +44,8 @@ class AppColors {
 
   static const Color lightGreen = Color(0xff5BD7BC);
   static const Color lightGreen2 = Color(0xffDEEFEF);
+  static const Color lightGreen4 = Color(0xffC6F8FF);
+  static const Color nevyBlue = Color(0xff03104A);
   static const Color lightGreen3 = Color(0xffC6F8FF);
   static const Color lightWhite = Color(0xffEEF6FF);
   static const Color lightBlue = Color(0xff57b2f4);
