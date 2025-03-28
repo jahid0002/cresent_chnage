@@ -7,9 +7,10 @@ import '../../../components/custom_image/custom_image.dart';
 import '../../../components/custom_text/custom_text.dart';
 class CustomSocialButton extends StatelessWidget {
   final Function()? onTap;
-  final String? name;
+  final String name;
   final String? imagePath;
-  const CustomSocialButton({super.key, this.onTap, this.name, this.imagePath});
+  final Color? color;
+  const CustomSocialButton({super.key, this.onTap, required this.name, this.imagePath, this.color});
 
   @override
   Widget build(BuildContext context) {
@@ -21,7 +22,7 @@ class CustomSocialButton extends StatelessWidget {
           height: 50.h,
           width: MediaQuery.sizeOf(context).width / 1.3,
           decoration: BoxDecoration(
-            color: AppColors.offWhite,
+            color: color?? AppColors.offWhite,
             borderRadius: BorderRadius.circular(20),
           ),
           child: Center(
@@ -29,15 +30,15 @@ class CustomSocialButton extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.center,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                CustomImage(
-                  imageSrc: imagePath?? AppIcons.google,
+              if(imagePath != null)  CustomImage(
+                  imageSrc: imagePath?? "",
                   imageColor: AppColors.primary,
                   height: 25.h,
                   width: 25.w,
                 ),
                 CustomText(
                   left: 10.w,
-                  text: name?? AppStrings.signUpwithGoogle,
+                  text: name,
                   fontSize: 16.w,
                   fontWeight: FontWeight.w400,
                   color: AppColors.primary,

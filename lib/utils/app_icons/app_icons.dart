@@ -15,6 +15,10 @@ class AppIcons {
    static const String two = "$basePath/two.svg";
    static const String three = "$basePath/three.svg";
    static const String four = "$basePath/four.svg";
+   static const String crescentLogo = "$basePath/crescentLogo.svg";
+   static const String lion = "$basePath/lion.png";
+   static const String arrowDown = "$basePath/arrow-down-svgrepo-com.svg";
+   static const String calendar = "$basePath/icon-calendar.svg";
 //   static const String eyeOff = "$basePath/eyeOff.svg";
 
 //   ///=========================Nab bar Icon ======================

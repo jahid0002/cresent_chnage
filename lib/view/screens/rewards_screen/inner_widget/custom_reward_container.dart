@@ -18,107 +18,82 @@ class CustomRewardContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(bottom: 20, left: 20, right: 20),
+      padding: const EdgeInsets.only(bottom: 20, left: 0, right: 0),
       child: GestureDetector(
         onTap: (){
           Get.toNamed(AppRoutes.businessRewardsScreen);
         },
-        child: Container(
-          width: MediaQuery.sizeOf(context).width,
-          height: MediaQuery.sizeOf(context).height / 3,
-          decoration: BoxDecoration(
-            color: AppColors.white02,
-            borderRadius: BorderRadius.circular(25),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Stack(
-                clipBehavior: Clip.none,
-                children: [
-                  CustomNetworkImage(
-                    imageUrl: image?? AppConstants.banner1,
-                    height: 200.h,
-                    width: MediaQuery.sizeOf(context).width,
-                    borderRadius: BorderRadius.only(
-                      topLeft: Radius.circular(25),
-                      topRight: Radius.circular(25),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Stack(
+              clipBehavior: Clip.none,
+              children: [
+                CustomNetworkImage(
+                  imageUrl: image?? AppConstants.banner1,
+                  height: MediaQuery.sizeOf(context).height /3.4,
+                  width: MediaQuery.sizeOf(context).width,
+                  borderRadius: BorderRadius.circular(20),
+
+                ),
+                Positioned(
+                  top: 10.h,
+                  right: 10.w,
+                  child: Container(
+                    height: 30,
+                    // width: 60,
+                    padding: EdgeInsets.symmetric(
+                      horizontal: 15,
                     ),
-                  ),
-                  Positioned(
-                    top: 10.h,
-                    right: 10.w,
-                    child: Container(
-                      height: 30,
-                      // width: 60,
-                      padding: EdgeInsets.symmetric(
-                        horizontal: 15,
-                      ),
-                      decoration: BoxDecoration(
-                          color: AppColors.lightBlue2,
-                          borderRadius: BorderRadius.circular(25)),
-                      child: Center(
-                          child: CustomText(
-                            text: rightText?? "10% off your next purchase",
-                            fontSize: 12,
-                            fontWeight: FontWeight.w400,
-                            color: AppColors.black,
-                          )),
-                    ),
-                  ),
-                  Positioned(
-                    top: 180.h,
-                    left: 20.w,
-                    child: Container(
-                      height: 40,
-                      // width: 60,
-                      padding: EdgeInsets.symmetric(
-                        horizontal: 15,
-                      ),
-                      decoration: BoxDecoration(
-                          color: AppColors.primary,
-                          borderRadius: BorderRadius.circular(25)),
-                      child: Center(
-                          child: CustomText(
-                            text: leftText ??"10% off your next purchase",
-                            fontSize: 16,
-                            fontWeight: FontWeight.w400,
-                          )),
-                    ),
-                  ),
-                ],
-              ),
-              SizedBox(height: 25.h,),
-              Padding(
-                padding: const EdgeInsets.only(left: 30),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisAlignment: MainAxisAlignment.start,
-                  children: [
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.start,
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Icon(Icons.location_on_outlined),
-                        CustomText(
-                          text: location?? "Sydney Australia",
+                    decoration: BoxDecoration(
+                        color: AppColors.lightBlue2,
+                        borderRadius: BorderRadius.circular(25)),
+                    child: Center(
+                        child: CustomText(
+                          text: rightText?? "10% off your next purchase",
                           fontSize: 12,
                           fontWeight: FontWeight.w400,
-                          color: AppColors.black_05,
+                          color: AppColors.black,
+                        )),
+                  ),
+                ),
+                Positioned(
+                  bottom: 10,
+                  left: 0.w,
+                  child:  Padding(
+                    padding: const EdgeInsets.only(left: 30),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.start,
+                      children: [
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Icon(Icons.location_on_outlined,color: AppColors.white,),
+                            CustomText(
+                              text: location?? "Sydney Australia",
+                              fontSize: 12,
+                              fontWeight: FontWeight.w400,
+                              color: AppColors.white,
+                            ),
+                          ],
                         ),
+                        CustomText(
+                          text: name?? "Purple Parrot",
+                          fontSize: 15,
+                          fontWeight: FontWeight.w400,
+                          color: AppColors.white,
+                        )
                       ],
                     ),
-                    CustomText(
-                      text: name?? "Purple Parrot",
-                      fontSize: 15,
-                      fontWeight: FontWeight.w400,
-                      color: AppColors.black_05,
-                    )
-                  ],
+                  )
                 ),
-              )
-            ],
-          ),
+              ],
+            ),
+            SizedBox(height: 25.h,),
+
+          ],
         ),
       ),
     );

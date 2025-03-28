@@ -44,7 +44,7 @@ class CustomText extends StatelessWidget {
         text,
         maxLines: maxLines,
         overflow: overflow,
-        style: GoogleFonts.lora(
+        style: GoogleFonts.poppins(
           fontSize: fontSize.w,
           fontWeight: fontWeight,
           color: color,

@@ -2,6 +2,7 @@
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/utils/app_icons/app_icons.dart';
 import 'package:crescent_changes/utils/app_strings/app_strings.dart';
+import 'package:crescent_changes/view/components/custom_button/custom_button.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -31,11 +32,15 @@ class SocialScreen extends StatelessWidget {
             CustomText(
               text:
                   "Join thousands of donors in supporting local\nmosques, projects and charities by round ups",
-              fontSize: 12.w,
+              fontSize: 14.w,
               color: AppColors.white,
               fontWeight: FontWeight.w400,
               maxLines: 2,
               bottom: 40.h,
+            ),
+            CustomSocialButton(
+             // imagePath: AppIcons.google,
+              name: AppStrings.createAccount,
             ),
             CustomSocialButton(
               imagePath: AppIcons.google,
@@ -59,7 +64,7 @@ class SocialScreen extends StatelessWidget {
                 children: [
                   CustomText(
                     text: AppStrings.alreadyHaveAnAccount,
-                    fontSize: 12.w,
+                    fontSize: 16.w,
                     fontWeight: FontWeight.w400,
                     color: AppColors.white,
                     right: 10.w,
@@ -70,11 +75,10 @@ class SocialScreen extends StatelessWidget {
                       },
                       child: CustomText(
                         text: AppStrings.logIn,
-                        fontSize: 12.w,
+                        fontSize: 16.w,
                         fontWeight: FontWeight.w400,
                         color: AppColors.white,
-                      )
-                  ),
+                      )),
                 ],
               ),
             )

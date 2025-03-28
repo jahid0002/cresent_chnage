@@ -1,6 +1,7 @@
 // ignore_for_file: prefer_const_constructors
 
 import 'package:crescent_changes/core/app_routes/app_routes.dart';
+import 'package:crescent_changes/helper/shared_prefe/shared_prefe.dart';
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/utils/app_const/app_const.dart';
 import 'package:crescent_changes/utils/app_strings/app_strings.dart';
@@ -81,8 +82,11 @@ class DonationTypeScreen extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 40.0),
             child: Column(
               children: [
-                CustomButton(
-                  onTap: () {
+                CustomButton( 
+                  fillColor: AppColors.white02,
+                  textColor: AppColors.black,
+                  onTap: () { 
+                     SharePrefsHelper.setString(AppConstants.donationType, AppStrings.roundUp);
                     Get.toNamed(AppRoutes.envelopTypeScreen);
                   },
                   title: AppStrings.roundUp,
@@ -93,8 +97,10 @@ class DonationTypeScreen extends StatelessWidget {
                 CustomButton(
                   fillColor: AppColors.white02,
                   textColor: AppColors.black,
-                  onTap: () {
-                    Get.toNamed(AppRoutes.roundUpThreshholdScreen);
+                  onTap: () {  
+                     SharePrefsHelper.setString(AppConstants.donationType, AppStrings.oneTime);
+                     Get.toNamed(AppRoutes.envelopTypeScreen);
+                    // Get.toNamed(AppRoutes.roundUpThreshholdScreen);
                   },
                   title: AppStrings.oneTime,
                 ),
@@ -104,7 +110,10 @@ class DonationTypeScreen extends StatelessWidget {
                 CustomButton(
                   fillColor: AppColors.white02,
                   textColor: AppColors.black,
-                  onTap: () {},
+                  onTap: () {  
+                     SharePrefsHelper.setString(AppConstants.donationType, AppStrings.reoccuring);
+                     Get.toNamed(AppRoutes.envelopTypeScreen);
+                  },
                   title: AppStrings.reoccuring,
                 ),
                 SizedBox(

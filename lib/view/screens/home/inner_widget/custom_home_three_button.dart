@@ -1,6 +1,7 @@
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class CustomHomeThreeButton extends StatelessWidget {
   final String name;
@@ -23,15 +24,15 @@ class CustomHomeThreeButton extends StatelessWidget {
         onTap: onTap,
         child: Container(
           // height: 35.h,
-          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+          padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 8.w),
           decoration: BoxDecoration(
-            color: color ?? AppColors.primary2,
+            color: color ?? AppColors.primary,
             borderRadius: BorderRadius.circular(30),
           ),
           child: CustomText(
             color: textClr ?? AppColors.white02,
             text: name,
-            fontSize: fontSize,
+            fontSize: fontSize.w,
             fontWeight: FontWeight.w400,
           ),
         ),

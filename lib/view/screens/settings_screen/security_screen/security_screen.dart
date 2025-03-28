@@ -38,14 +38,18 @@ class SecurityScreen extends StatelessWidget {
            child: Padding(
              padding: EdgeInsets.symmetric(horizontal: 20, vertical: 8.0),
              child: ListView(
+               padding: EdgeInsets.zero,
                 shrinkWrap: true,
                children: [
-                 CustomText(
-                   text: AppStrings.changePassword,
-                   fontSize: 20.w,
-                   fontWeight: FontWeight.w400,
-                   color: AppColors.black,
-                   bottom: 20.h,
+                 Align(
+                   alignment: Alignment.centerLeft,
+                   child: CustomText(
+                     text: AppStrings.changePassword,
+                     fontSize: 20.w,
+                     fontWeight: FontWeight.w500,
+                     color: AppColors.black,
+                     bottom: 50.h,
+                   ),
                  ),
                  CustomFormCard(
                      title: AppStrings.changePassword,
@@ -65,7 +69,7 @@ class SecurityScreen extends StatelessWidget {
                    bottom: 80.h,
                    maxLines: 3,
                  ),
-                 CustomButton(onTap: (){}, title: AppStrings.confirm,)
+                 CustomButton(onTap: (){}, title: AppStrings.confirm,fillColor: AppColors.primary,)
                ],
              ),
            ),

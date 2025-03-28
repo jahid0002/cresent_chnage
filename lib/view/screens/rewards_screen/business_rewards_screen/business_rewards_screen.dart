@@ -1,4 +1,5 @@
 // ignore_for_file: prefer_const_constructors
+import 'package:crescent_changes/core/app_routes/app_routes.dart';
 import 'package:crescent_changes/utils/app_colors/app_colors.dart';
 import 'package:crescent_changes/utils/app_const/app_const.dart';
 import 'package:crescent_changes/utils/app_strings/app_strings.dart';
@@ -9,6 +10,7 @@ import 'package:crescent_changes/view/components/custom_text/custom_text.dart';
 import 'package:crescent_changes/view/components/custom_text_field/custom_text_field.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/get.dart';
 
 class BusinessRewardsScreen extends StatelessWidget {
   const BusinessRewardsScreen({super.key});
@@ -89,7 +91,7 @@ class BusinessRewardsScreen extends StatelessWidget {
                Container(
                  padding: EdgeInsets.symmetric(horizontal: 20, vertical: 20),
                  decoration: BoxDecoration(
-                   color: AppColors.primary2,
+                   color: AppColors.primary,
                    borderRadius: BorderRadius.circular(20.r),
                  ),
                  child: Column(
@@ -129,7 +131,20 @@ class BusinessRewardsScreen extends StatelessWidget {
                  suffixIcon: Icon(Icons.keyboard_arrow_down_rounded),
                ),
                SizedBox(height: 20.h,),
-               CustomButton(onTap: (){}, title: AppStrings.redeem,)
+               CustomText(
+                 top: 6.h,
+                 text:
+                 "Once you use this reward you have 24 hours to redeem",
+                 fontSize: 14.w,
+                 fontWeight: FontWeight.w400,
+                 color: AppColors.black,
+                 maxLines: 2,
+                 textAlign: TextAlign.center,
+                 bottom: 20.h,
+               ),
+               CustomButton(onTap: (){
+                 Get.toNamed(AppRoutes.redeemedPage);
+               }, title: AppStrings.redeem,fillColor: AppColors.primary,)
              ],
            ),
          )

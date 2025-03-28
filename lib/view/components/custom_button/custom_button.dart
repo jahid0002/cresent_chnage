@@ -50,7 +50,7 @@ class CustomButton extends StatelessWidget {
           border: isBorder
               ? Border.all(color: textColor, width: borderWidth ?? .05)
               : null,
-          borderRadius: BorderRadius.circular(borderRadius ?? 15),
+          borderRadius: BorderRadius.circular(borderRadius ?? 17),
           color: fillColor,
         ),
         child: CustomText(
